@@ -2,12 +2,11 @@
 
 ## Slide 1: Judul & Identitas
 - **Judul:** Prediksi Kepuasan Penumpang Maskapai Penerbangan (Benchmark Hong et al., 2023)
-- **Nomor Kelompok:** [Isi Nomor Kelompok]
+- **Nomor Kelompok:** [0]
 - **Anggota:**
-  1. [Nama Anggota 1] — `[NIM 1]`
-  2. [Nama Anggota 2] — `[NIM 2]`
-  3. [Nama Anggota 3] — `[NIM 3]`
-
+  1. [DEA HESTI HANDAYANI] — `[251552010025]`
+  2. [SITI ZAHRA RAMDHANI] — `[251552010045]`
+  
 ## Slide 2: Dataset & Anti-Data-Leakage
 - Train: 103.904 baris | Test: 25.976 baris (SHA-256 terverifikasi).
 - `ColumnTransformer` + `Pipeline` di-`fit` eksklusif pada *training fold* (5-Fold Stratified CV).

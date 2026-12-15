@@ -1,11 +1,10 @@
 # LAPORAN UTS MACHINE LEARNING
 ## Prediksi Kepuasan Penumpang Maskapai Penerbangan & Benchmark Hong et al. (2023)
 
-- **Nomor Kelompok:** [Isi Nomor Kelompok]
+- **Nomor Kelompok:** [0]
 - **Anggota:**
-  1. [Nama Anggota 1] — `[NIM 1]`
-  2. [Nama Anggota 2] — `[NIM 2]`
-  3. [Nama Anggota 3] — `[NIM 3]`
+  1. [Nama Anggota 1] — `[251552010025]`
+  2. [Nama Anggota 2] — `[251552010045]`
 
 ## 1. Pendahuluan & Metodologi
 Eksperimen menggunakan dataset *Airline Passenger Satisfaction* (`train.csv` = 103.904 baris; `test.csv` = 25.976 baris dengan verifikasi SHA-256). Seluruh imputasi median `Arrival Delay in Minutes`, encoding, dan `StandardScaler` dibungkus dalam `ColumnTransformer` dengan **5-Fold Stratified CV** pada `train.csv` sebelum diuji satu kali pada `test.csv`.
